@@ -1,6 +1,6 @@
 # Z(p) Irrationality & Transcendence Explorer
 
-[![CI](https://github.com/kugguk2022/zp-program/actions/workflows/ci.yml/badge.svg)](https://github.com/kugguk2022/zp-program/actions/workflows/ci.yml)
+[![CI](https://github.com/EncapsulatorP/zp-program/actions/workflows/ci.yml/badge.svg)](https://github.com/EncapsulatorP/zp-program/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 Heuristic probes for algebraic structure of hard constants (odd zetas, polylog-type periods, and Schanuel-style tuples). We document the closed form for even cases, then run reproducible PSLQ scans—both algebraic (single number) and linear-independence (many numbers)—to gather numerical evidence where proofs are out of reach.
